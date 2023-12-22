@@ -26,4 +26,5 @@ dist/
 .idea
 
 # Visual Studio Code
-.vscode
+config.bat
+node_modules

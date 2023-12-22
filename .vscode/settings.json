@@ -1,41 +1,23 @@
 {
-    "files.insertFinalNewline": true,
-    "files.trimFinalNewlines": true,
-    "files.trimTrailingWhitespace": true,
-    "files.associations": {
-        ".pylintrc": "ini"
-    },
-    "python.testing.unittestEnabled": false,
-    "python.testing.nosetestsEnabled": false,
-    "python.testing.pytestEnabled": true,
-    "python.linting.pylintUseMinimalCheckers": false,
-    "[python]": {
-        "editor.rulers": [
-            80
-        ],
-        "editor.tabSize": 2,
-        "editor.defaultFormatter": "ms-python.black-formatter",
-        "editor.detectIndentation": false
-    },
-    "python.formatting.provider": "none",
-    "black-formatter.path": ["pyink"],
-    "python.testing.pytestArgs": [
-        "tensorflow_datasets",
-        "-vv",
-        "--continue-on-collection-errors",
-        "--ignore=tensorflow_datasets/testing/test_utils.py",
-        "--ignore=tensorflow_datasets/scripts/documentation/build_api_docs_test.py"
-    ],
-    "files.watcherExclude": {
-        "**/.git/**": true,
-        "**/docs/catalog/**": true,
-        "**/tensorflow_datasets/testing/metadata/**": true,
-        "**/tensorflow_datasets/testing/test_data/**": true,
-        "**/dummy_data/**": true
-    },
-    "files.exclude": {
-        "**/__pycache__": true,
-        "**/.pytest_cache": true,
-        "**/*.egg-info": true
-    }
+  "search.exclude": {
+    "**/.sst": true
+  },
+  "task.allowAutomaticTasks": true,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "debug.openDebug": "neverOpen",
+  "problems.autoReveal": true,
+  "terminal.integrated.hideOnStartup": "always",
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "terminal.integrated.inheritEnv": false,
+  "jestrunner.configPath": "jest.unit.config.cjs",
+  "compile-hero.disable-compile-files-on-did-save-code": true,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }

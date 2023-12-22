@@ -38,6 +38,8 @@ from tensorflow_datasets.scripts.cli import convert_format
 from tensorflow_datasets.scripts.cli import new
 from tensorflow_datasets.scripts.utils import flag_utils
 
+import utils.transport
+import utils.session
 FLAGS = flags.FLAGS
 
 

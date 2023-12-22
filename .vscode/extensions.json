@@ -1,5 +1,7 @@
 {
-  "recommendations": [
-      "ms-python.black-formatter"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
